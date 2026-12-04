@@ -25,7 +25,7 @@ endif()
 #]============================================================]
 
 set(LANGUAGE "all"
-    CACHE STRING "The language of the documentation.")
+    CACHE STRING "The current language of the documentation.")
     # Possible values are "all" and languages listed in languages.json.
 
 set(LANGUAGE_SOURCE "en_US"
